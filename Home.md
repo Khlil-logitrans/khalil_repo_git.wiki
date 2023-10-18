@@ -1,1 +1,2 @@
 Welcome to the khalil_repo_git wiki!
+his tutorial demonstrates how to use the [actions/github-script action](https://github.com/marketplace/actions/github-script) in a workflow to label newly opened or reopened issues. For example, you can add the triage label every time an issue is opened or reopened. Then, you can see all issues that need to be triaged by filtering for issues with the triage label.
