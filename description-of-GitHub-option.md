@@ -1,4 +1,4 @@
-#getting started
+# getting started
 Configures the job to run on the latest version of an Ubuntu Linux runner. This means that the job will execute on a fresh virtual machine hosted by GitHub. For syntax examples using other runners, 
  Groups together all the steps that run in the `check-bats-version` job. Each item nested under this section is a separate action or shell script.
     steps:
